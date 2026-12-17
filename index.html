@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Avtar Singh Wellness Coach – Mandi Gobindgarh</title>
+<meta name="description" content="Avtar Singh Wellness Coach in Mandi Gobindgarh, Punjab. Weight Loss, Weight Gain, General Wellness &amp; Specialized Wellness Programs, BMI calculator, and free 15-min health checkup.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Noto+Sans+Gurmukhi:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F3F8F4;
+  --surf:#ffffff;
+  --ink:#10302A;
+  --mute:#4D6A62;
+  --brand:#0F5C46;
+  --brand-dk:#0A4232;
+  --brand2:#D8F3E3;
+  --acc:#F2A31B;
+  --line:#D3E3DA;
+  --onbrand:#ffffff;
+  --shadow:0 12px 32px rgba(16,48,42,.08);
+  --shadow-lg:0 24px 56px rgba(16,48,42,.16);
+  --r-lg:28px;
+  --r-md:20px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0B1F1A;--surf:#12302A;--ink:#EAF6EF;--mute:#9DBDB0;--brand:#4FD1A0;--brand-dk:#36B083;--brand2:#18423A;--acc:#F5B23E;--line:#24504A;--onbrand:#06241B;
+    --shadow:0 12px 32px rgba(0,0,0,.32);--shadow-lg:0 24px 56px rgba(0,0,0,.48);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0B1F1A;--surf:#12302A;--ink:#EAF6EF;--mute:#9DBDB0;--brand:#4FD1A0;--brand-dk:#36B083;--brand2:#18423A;--acc:#F5B23E;--line:#24504A;--onbrand:#06241B;
+  --shadow:0 12px 32px rgba(0,0,0,.32);--shadow-lg:0 24px 56px rgba(0,0,0,.48);
+}
+
+*{box-sizing:border-box}
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px);
+  -webkit-text-size-adjust:100%;
+}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:400 17px/1.6 'Outfit','Noto Sans Gurmukhi',system-ui,sans-serif;
+  overflow-x:hidden;
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+:lang(pa) body{font-family:'Noto Sans Gurmukhi','Outfit',system-ui,sans-serif;line-height:1.75}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:40}
+body.no-scroll{overflow:hidden}
+
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;letter-spacing:-.015em}
+h1{font-size:clamp(2.15rem,5.2vw,4rem);font-weight:800}
+h2{font-size:clamp(1.75rem,4vw,2.7rem);font-weight:800}
+h3{font-size:1.18rem;font-weight:700}
+p{margin:0 0 1em;color:var(--mute)}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:76px 0}
+.sec-head{max-width:720px;margin-bottom:34px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;
+  color:var(--brand);background:var(--brand2);
+  padding:6px 14px;border-radius:99px;margin-bottom:14px;
+}
+.pulse-dot{
+  width:8px;height:8px;border-radius:50%;background:#25D366;
+  box-shadow:0 0 0 0 rgba(37,211,102,.7);
+  animation:pulseRing 2s infinite;
+}
+@keyframes pulseRing{
+  0%{box-shadow:0 0 0 0 rgba(37,211,102,.65)}
+  70%{box-shadow:0 0 0 8px rgba(37,211,102,0)}
+  100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}
+}
+
+/* Header & Navigation */
+header{
+  position:sticky;top:env(safe-area-inset-top,0px);z-index:30;
+  background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;height:70px}
+.logo{font-weight:800;font-size:1.05rem;text-decoration:none;display:flex;gap:10px;align-items:center;line-height:1.15}
+.logo i{width:34px;height:34px;border-radius:50% 50% 50% 8px;background:linear-gradient(135deg,var(--brand),var(--acc));display:grid;place-items:center;color:#fff;font-style:normal;font-size:.95rem;flex-shrink:0}
+.logo span small{display:block;font-size:.72rem;font-weight:600;color:var(--brand);letter-spacing:.03em}
+nav{display:flex;gap:18px;align-items:center}
+nav a{text-decoration:none;font-weight:600;font-size:.94rem;transition:color .2s;white-space:nowrap}
+nav a:hover{color:var(--brand)}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.icon-btn{
+  border:2px solid var(--line);background:var(--surf);color:var(--ink);
+  width:40px;height:40px;border-radius:12px;cursor:pointer;display:grid;place-items:center;font-size:1.1rem;
+  transition:border-color .2s,transform .2s;
+}
+.icon-btn:hover{border-color:var(--brand);transform:translateY(-1px)}
+.lang{display:flex;border:2px solid var(--brand);border-radius:99px;overflow:hidden;flex-shrink:0}
+.lang button{border:0;background:none;color:var(--brand);font:700 .82rem inherit;font-family:inherit;padding:6px 11px;cursor:pointer;transition:background .2s,color .2s}
+.lang button[aria-pressed=true]{background:var(--brand);color:var(--onbrand)}
+.menu-btn{display:none}
+
+/* Mobile Drawer */
+.mob-nav{
+  display:none;flex-direction:column;gap:8px;padding:14px 20px 18px;
+  border-top:1px solid var(--line);background:var(--surf);
+}
+.mob-nav.open{display:flex;animation:dropDown .25s ease-out}
+.mob-nav a{
+  text-decoration:none;font-weight:600;padding:10px 12px;border-radius:12px;background:var(--bg);
+}
+@keyframes dropDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;
+  font:700 .96rem inherit;font-family:inherit;padding:13px 22px;border-radius:99px;
+  text-decoration:none;background:var(--brand);color:var(--onbrand);
+  transition:transform .2s cubic-bezier(.22,1,.36,1),box-shadow .2s,background .2s;
+  min-height:46px;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,92,70,.24)}
+.btn:active{transform:translateY(0)}
+.btn.sm{padding:8px 14px;font-size:.86rem;min-height:38px}
+.btn.wa{background:#25D366;color:#052C16}
+.btn.wa:hover{box-shadow:0 8px 20px rgba(37,211,102,.32)}
+.btn.acc{background:linear-gradient(135deg,var(--acc),#ffbe47);color:#1B1404}
+.btn.ghost{background:none;color:var(--brand);box-shadow:inset 0 0 0 2px var(--brand)}
+
+/* Hero */
+.hero{padding:42px 0 72px;position:relative;overflow:hidden}
+.hero::before,.hero::after{
+  content:"";position:absolute;border-radius:50%;pointer-events:none;z-index:0;filter:blur(10px);
+}
+.hero::before{
+  top:-140px;left:-140px;width:360px;height:360px;
+  background:radial-gradient(circle,color-mix(in srgb,var(--acc) 16%,transparent),transparent 70%);
+}
+.hero::after{
+  top:-100px;right:-140px;width:480px;height:480px;
+  background:radial-gradient(circle,color-mix(in srgb,var(--brand) 20%,transparent),transparent 70%);
+}
+.hero .wrap{display:grid;grid-template-columns:1.12fr .88fr;gap:44px;align-items:center;position:relative;z-index:1}
+.hero p.lead{font-size:1.12rem;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px;
+}
+.stat{
+  background:color-mix(in srgb,var(--surf) 84%,transparent);
+  backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:18px;padding:14px 16px;
+  box-shadow:var(--shadow);
+}
+.stat strong{display:block;font-size:1.25rem;font-weight:800;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--mute)}
+
+/* Hero Visual with Floating Photo + Animated Rings */
+.hero-vis{position:relative;display:grid;place-items:center;padding:10px}
+.hero-photo-frame{
+  position:relative;width:100%;max-width:390px;aspect-ratio:3/4;
+  border-radius:36px 36px 36px 110px;overflow:hidden;
+  box-shadow:var(--shadow-lg);border:4px solid var(--surf);
+  animation:heroFloat 6s ease-in-out infinite;
+}
+.hero-photo-frame img{
+  width:100%;height:100%;object-fit:cover;object-position:top center;
+  transition:transform .8s cubic-bezier(.22,1,.36,1);
+}
+.hero-photo-frame:hover img{transform:scale(1.05)}
+.hero-photo-frame::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 56%,rgba(10,36,28,.8) 100%);
+  pointer-events:none;
+}
+.hero-caption{position:absolute;left:22px;right:20px;bottom:18px;z-index:2;color:#fff}
+.hero-caption strong{display:block;font-size:1.08rem}
+.hero-caption span{font-size:.84rem;opacity:.92}
+
+.rings-badge{
+  position:absolute;right:-8px;top:20px;z-index:3;
+  background:var(--brand);color:var(--onbrand);
+  border-radius:24px;padding:14px 16px;width:148px;
+  box-shadow:var(--shadow-lg);text-align:center;
+  animation:badgeFloat 5s ease-in-out infinite reverse;
+}
+.rings-badge svg{width:86px;margin:0 auto 6px}
+.rings-badge circle{fill:none;stroke-width:14;stroke-linecap:round}
+.rings-badge .t{stroke:rgba(255,255,255,.2)}
+.rings-badge .v{stroke-dasharray:var(--c);stroke-dashoffset:var(--c);animation:fill 1.6s .3s ease-out forwards}
+@keyframes fill{to{stroke-dashoffset:var(--o)}}
+.rings-badge .legend{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;font-size:.72rem;font-weight:600}
+
+@keyframes heroFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes badgeFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+/* Interactive Services / Programs Explorer */
+.prog-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.prog-tab{
+  border:2px solid var(--line);background:var(--surf);color:var(--ink);
+  font:700 .9rem inherit;font-family:inherit;padding:10px 18px;border-radius:99px;cursor:pointer;
+  transition:all .22s;display:inline-flex;align-items:center;gap:8px;
+}
+.prog-tab .cnt{
+  font-size:.75rem;padding:2px 8px;border-radius:99px;
+  background:var(--brand2);color:var(--brand);
+}
+.prog-tab.active,.prog-tab:hover{background:var(--brand);border-color:var(--brand);color:var(--onbrand)}
+.prog-tab.active .cnt,.prog-tab:hover .cnt{background:rgba(255,255,255,.22);color:var(--onbrand)}
+
+.cat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.cat-card{
+  background:var(--surf);border:1px solid var(--line);border-radius:24px;padding:26px;
+  box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;
+}
+.cat-card.hidden-prog{display:none}
+.cat-card.solo-view{grid-column:span 2}
+.cat-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.cat-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.cat-title{display:flex;align-items:center;gap:12px}
+.cat-ic{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.5rem;
+  background:var(--brand2);flex-shrink:0;
+}
+.cat-title h3{margin:0;font-size:1.25rem}
+.cat-title span{font-size:.82rem;color:var(--mute);font-weight:600}
+
+.prog-list{display:flex;flex-wrap:wrap;gap:9px}
+.prog-chip{
+  border:1.5px solid var(--line);background:var(--bg);color:var(--ink);
+  border-radius:14px;padding:9px 13px;font:600 .88rem/1.3 inherit;font-family:inherit;
+  cursor:pointer;display:inline-flex;align-items:center;gap:7px;text-align:left;
+  transition:all .2s cubic-bezier(.22,1,.36,1);
+}
+.prog-chip .dot{color:var(--brand);font-weight:800}
+.prog-chip:hover{
+  border-color:var(--brand);background:var(--brand);color:var(--onbrand);
+  transform:translateY(-2px);box-shadow:0 6px 14px rgba(15,92,70,.2);
+}
+.prog-chip:hover .dot{color:var(--acc)}
+
+/* Cool Animated Photo Gallery & Transformation Section */
+.band{background:var(--brand2)}
+.gallery-tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.tab-btn{
+  border:2px solid var(--line);background:var(--surf);color:var(--ink);
+  font:700 .9rem inherit;font-family:inherit;padding:9px 18px;border-radius:99px;cursor:pointer;
+  transition:all .2s;
+}
+.tab-btn.active,.tab-btn:hover{background:var(--brand);border-color:var(--brand);color:var(--onbrand)}
+
+.photo-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.photo-card{
+  grid-column:span 4;
+  position:relative;border-radius:22px;overflow:hidden;
+  background:var(--surf);border:1px solid var(--line);box-shadow:var(--shadow);
+  cursor:pointer;transform-style:preserve-3d;
+  transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s;
+}
+.photo-card.featured{grid-column:span 6}
+.photo-card.hidden-cat{display:none}
+.photo-wrap{position:relative;width:100%;aspect-ratio:4/5;overflow:hidden;background:#0e2a23}
+.photo-card.featured .photo-wrap{aspect-ratio:1/1}
+.photo-wrap img{
+  width:100%;height:100%;object-fit:cover;object-position:top center;
+  transition:transform .7s cubic-bezier(.22,1,.36,1);
+}
+.photo-wrap::before{
+  content:"";position:absolute;inset:0;z-index:2;
+  background:linear-gradient(115deg,transparent 25%,rgba(255,255,255,.32) 50%,transparent 75%);
+  transform:translateX(-120%);transition:transform .75s ease;pointer-events:none;
+}
+.photo-card:hover .photo-wrap::before{transform:translateX(120%)}
+.photo-card:hover .photo-wrap img{transform:scale(1.07)}
+.photo-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+
+.photo-tag{
+  position:absolute;top:14px;left:14px;z-index:3;
+  background:rgba(10,36,28,.8);backdrop-filter:blur(6px);color:#fff;
+  font-size:.76rem;font-weight:700;padding:5px 12px;border-radius:99px;
+  border:1px solid rgba(255,255,255,.2);
+}
+.photo-zoom{
+  position:absolute;top:14px;right:14px;z-index:3;
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  background:rgba(255,255,255,.92);color:#0F5C46;font-weight:800;font-size:.95rem;
+  opacity:0;transform:scale(.8);transition:all .25s;
+}
+.photo-card:hover .photo-zoom{opacity:1;transform:scale(1)}
+.photo-meta{padding:16px 18px}
+.photo-meta h3{font-size:1.02rem;margin-bottom:4px}
+.photo-meta p{font-size:.88rem;margin:0}
+
+/* Scroll Reveal Animations */
+.reveal{opacity:0;transform:translateY(26px) scale(.97);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:translateY(0) scale(1)}
+
+/* Split & Card */
+.card{
+  background:var(--surf);border:1px solid var(--line);border-radius:var(--r-md);padding:24px;
+  box-shadow:var(--shadow);
+}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.yes,.no{padding:24px;border-radius:20px;background:var(--surf);border-left:6px solid var(--brand);box-shadow:var(--shadow)}
+.no{border-left-color:var(--acc)}
+
+/* BMI & Forms */
+.bmi{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+label{display:block;font-weight:600;margin:0 0 14px;font-size:.95rem}
+input,select,textarea{
+  width:100%;margin-top:6px;padding:13px 14px;border-radius:14px;
+  border:2px solid var(--line);background:var(--surf);color:var(--ink);
+  font:400 16px/1.4 inherit;
+}
+input:focus,select:focus,textarea:focus{border-color:var(--brand);outline:none}
+.res{background:var(--surf);border-radius:24px;padding:28px;border:1px solid var(--line);min-height:240px;box-shadow:var(--shadow)}
+.num{font-size:4rem;font-weight:800;line-height:1;color:var(--brand)}
+.gauge{position:relative;height:14px;border-radius:99px;margin:26px 0 8px;background:linear-gradient(90deg,#5DADE2 0 22%,#3DBE7A 22% 48%,#F2A31B 48% 71%,#E5533D 71%)}
+.gauge b{position:absolute;top:-7px;width:6px;height:28px;border-radius:4px;background:var(--ink);left:0;transition:left .6s}
+.note{font-size:.85rem}
+.err{color:#D1432E;font-size:.88rem;min-height:1.2em;margin-bottom:8px;font-weight:600}
+
+/* Popup Modal & Lightbox */
+.modal-backdrop{
+  position:fixed;inset:0;z-index:60;
+  background:rgba(8,24,19,.68);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  display:grid;place-items:center;padding:16px;
+  opacity:0;pointer-events:none;transition:opacity .28s ease;
+}
+.modal-backdrop.open{opacity:1;pointer-events:auto}
+.modal{
+  width:100%;max-width:500px;max-height:92vh;overflow-y:auto;
+  background:var(--surf);color:var(--ink);border-radius:26px;padding:26px 24px 24px;
+  border:1px solid var(--line);box-shadow:var(--shadow-lg);position:relative;
+  transform:translateY(20px) scale(.95);transition:transform .32s cubic-bezier(.22,1,.36,1);
+}
+.modal-backdrop.open .modal{transform:translateY(0) scale(1)}
+.modal-close{
+  position:absolute;top:14px;right:14px;width:36px;height:36px;border-radius:50%;
+  border:1px solid var(--line);background:var(--bg);color:var(--ink);
+  font-size:1.2rem;cursor:pointer;display:grid;place-items:center;
+}
+.modal-head{display:flex;align-items:center;gap:12px;margin-bottom:14px;padding-right:36px}
+.modal-avatar{width:54px;height:54px;border-radius:50%;object-fit:cover;object-position:top center;border:2px solid var(--brand);flex-shrink:0}
+.modal-badge{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);background:var(--brand2);padding:3px 10px;border-radius:99px;margin-bottom:4px}
+.modal-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+/* Lightbox */
+.lightbox-box{
+  position:relative;max-width:860px;width:100%;display:flex;flex-direction:column;align-items:center;
+  transform:scale(.94);transition:transform .3s cubic-bezier(.22,1,.36,1);
+}
+.modal-backdrop.open .lightbox-box{transform:scale(1)}
+.lightbox-img{max-height:76vh;width:auto;max-width:100%;border-radius:18px;box-shadow:var(--shadow-lg);background:#000}
+.lightbox-cap{color:#fff;text-align:center;margin-top:12px;font-size:1rem;font-weight:600}
+.lb-nav{
+  position:fixed;top:50%;transform:translateY(-50%);
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:rgba(255,255,255,.18);backdrop-filter:blur(6px);color:#fff;
+  font-size:1.4rem;cursor:pointer;display:grid;place-items:center;
+}
+.lb-prev{left:14px}.lb-next{right:14px}
+
+/* Floating WhatsApp & Mobile Sticky Bar */
+.fab{
+  position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:35;
+  width:58px;height:58px;border-radius:50%;background:#25D366;color:#06311A;
+  display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.28);font-size:1.7rem;text-decoration:none;
+  transition:transform .2s;
+}
+.fab:hover{transform:scale(1.08)}
+.mob-dock{
+  display:none;position:fixed;left:0;right:0;bottom:0;z-index:35;
+  background:color-mix(in srgb,var(--surf) 94%,transparent);
+  backdrop-filter:blur(12px);border-top:1px solid var(--line);
+  padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));
+  gap:8px;
+}
+.mob-dock .btn{flex:1;padding:10px 8px;font-size:.82rem;min-height:42px;border-radius:14px}
+
+footer{background:var(--ink);color:var(--bg);padding:44px 0;font-size:.95rem}
+footer p{color:inherit;opacity:.82;margin:0 0 6px}
+
+/* Responsive Breakpoints: Tablet & Mobile Optimization */
+@media (max-width:960px){
+  .cat-grid{grid-template-columns:1fr}
+  .cat-card.solo-view{grid-column:span 1}
+  .photo-card{grid-column:span 6}
+  .photo-card.featured{grid-column:span 12}
+}
+@media (max-width:780px){
+  nav a,.nav-cta-desk{display:none}
+  .menu-btn{display:grid}
+  section{padding:52px 0}
+  .hero{padding:26px 0 52px}
+  .hero .wrap,.split,.bmi{grid-template-columns:1fr}
+  .hero-vis{order:-1;margin-bottom:8px}
+  .hero-photo-frame{max-width:300px;border-radius:28px 28px 28px 82px}
+  .rings-badge{right:6px;top:10px;width:124px;padding:10px 12px}
+  .rings-badge svg{width:70px}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .stat{padding:10px}
+  .stat strong{font-size:1.05rem}
+  .stat span{font-size:.74rem}
+  .cat-card{padding:18px}
+  .prog-chip{width:100%;justify-content:space-between}
+  .photo-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .photo-card,.photo-card.featured{grid-column:span 1}
+  .photo-card.featured{grid-column:span 2}
+  .photo-meta{padding:12px}
+  .photo-meta h3{font-size:.94rem}
+  .photo-meta p{font-size:.8rem}
+  .modal-row{grid-template-columns:1fr}
+  .fab{display:none}
+  .mob-dock{display:flex}
+  footer{padding-bottom:88px}
+}
+@media (max-width:460px){
+  .photo-grid{grid-template-columns:1fr}
+  .photo-card.featured{grid-column:span 1}
+  .cta .btn{width:100%}
+  .hero-stats{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .rings-badge .v{animation:none;stroke-dashoffset:var(--o)}
+  .hero-photo-frame,.rings-badge,.pulse-dot{animation:none}
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top">
+      <i>🌿</i>
+      <span>Avtar Singh <small data-en="Wellness Coach" data-pa="ਵੈੱਲਨੈੱਸ ਕੋਚ">Wellness Coach</small></span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#services" data-en="Programs" data-pa="ਪ੍ਰੋਗਰਾਮ">Programs</a>
+      <a href="#gallery" data-en="Photos" data-pa="ਤਸਵੀਰਾਂ">Photos</a>
+      <a href="#bmi" data-en="BMI" data-pa="ਬੀਐਮਆਈ">BMI</a>
+      <a href="#contact" data-en="Contact" data-pa="ਸੰਪਰਕ">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn sm acc nav-cta-desk" type="button" data-open-popup data-en="Free Checkup" data-pa="ਮੁਫ਼ਤ ਚੈੱਕਅਪ">Free Checkup</button>
+      <div class="lang" role="group" aria-label="Language">
+        <button id="bEn" aria-pressed="true">EN</button>
+        <button id="bPa" aria-pressed="false">ਪੰਜਾਬੀ</button>
+      </div>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle dark mode">🌙</button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="mob-nav" id="mobNav">
+    <a href="#services" data-en="All Wellness Programs" data-pa="ਸਾਰੇ ਵੈੱਲਨੈੱਸ ਪ੍ਰੋਗਰਾਮ">All Wellness Programs</a>
+    <a href="#gallery" data-en="Transformations &amp; Camps" data-pa="ਬਦਲਾਅ ਅਤੇ ਕੈਂਪ">Transformations &amp; Camps</a>
+    <a href="#bmi" data-en="BMI Calculator" data-pa="ਬੀਐਮਆਈ ਕੈਲਕੁਲੇਟਰ">BMI Calculator</a>
+    <a href="#contact" data-en="Contact" data-pa="ਸੰਪਰਕ">Contact</a>
+    <button class="btn acc" type="button" data-open-popup data-en="Book Free Health Checkup" data-pa="ਮੁਫ਼ਤ ਸਿਹਤ ਚੈੱਕਅਪ ਬੁੱਕ ਕਰੋ">Book Free Health Checkup</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow"><span class="pulse-dot"></span><span data-en="Avtar Singh Wellness Coach · Mandi Gobindgarh" data-pa="ਅਵਤਾਰ ਸਿੰਘ ਵੈੱਲਨੈੱਸ ਕੋਚ · ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ">Avtar Singh Wellness Coach · Mandi Gobindgarh</span></span>
+        <h1 data-en="Small habits. Lasting transformation." data-pa="ਛੋਟੀਆਂ ਆਦਤਾਂ, ਪੱਕਾ ਸਿਹਤ ਬਦਲਾਅ।">Small habits. Lasting transformation.</h1>
+        <p class="lead" data-en="Personal guidance for Weight Loss, Healthy Weight Gain, PCOS/Thyroid support, and Daily Wellness — with Avtar Singh Wellness Coach." data-pa="ਅਵਤਾਰ ਸਿੰਘ ਵੈੱਲਨੈੱਸ ਕੋਚ ਨਾਲ ਭਾਰ ਘਟਾਉਣ, ਸਿਹਤਮੰਦ ਭਾਰ ਵਧਾਉਣ, PCOS/ਥਾਇਰਾਇਡ ਸਹਾਇਤਾ ਅਤੇ ਰੋਜ਼ਾਨਾ ਤੰਦਰੁਸਤੀ ਲਈ ਨਿੱਜੀ ਮਾਰਗਦਰਸ਼ਨ।"></p>
+        <div class="cta">
+          <button class="btn acc" type="button" data-open-popup data-en="Book Free Checkup" data-pa="ਮੁਫ਼ਤ ਚੈੱਕਅਪ ਬੁੱਕ ਕਰੋ">Book Free Checkup</button>
+          <a class="btn wa" data-wa="Hi Avtar Singh Wellness Coach, I want to know more about your programs." href="#"><span data-en="Chat on WhatsApp" data-pa="ਵਟਸਐਪ 'ਤੇ ਗੱਲ ਕਰੋ">Chat on WhatsApp</span></a>
+          <a class="btn ghost" href="#services" data-en="Explore 40+ Programs" data-pa="40+ ਪ੍ਰੋਗਰਾਮ ਵੇਖੋ">Explore 40+ Programs</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>40+</strong><span data-en="Specialized Programs" data-pa="ਵਿਸ਼ੇਸ਼ ਪ੍ਰੋਗਰਾਮ">Specialized Programs</span></div>
+          <div class="stat"><strong data-en="15 Min" data-pa="15 ਮਿੰਟ">15 Min</strong><span data-en="Free Body Checkup" data-pa="ਮੁਫ਼ਤ ਸਿਹਤ ਜਾਂਚ">Free Body Checkup</span></div>
+          <div class="stat"><strong data-en="1:1" data-pa="1:1">1:1</strong><span data-en="Online &amp; In-Person" data-pa="ਆਨਲਾਈਨ ਅਤੇ ਆਮ੍ਹੋ-ਸਾਹਮਣੇ">Online &amp; In-Person</span></div>
+        </div>
+      </div>
+
+      <div class="hero-vis">
+        <div class="hero-photo-frame">
+          <img src="photos/WhatsApp Image 2026-12-16 at 1.31.51 PM.jpeg" alt="Avtar Singh Wellness Coach" loading="eager">
+          <div class="hero-caption">
+            <strong>Avtar Singh Wellness Coach</strong>
+            <span data-en="Eat Right · Stay Fit · Feel Great" data-pa="ਸਹੀ ਖਾਓ · ਫਿੱਟ ਰਹੋ · ਵਧੀਆ ਮਹਿਸੂਸ ਕਰੋ">Eat Right · Stay Fit · Feel Great</span>
+          </div>
+        </div>
+        <div class="rings-badge" aria-hidden="true">
+          <svg viewBox="0 0 200 200">
+            <g transform="rotate(-90 100 100)">
+              <circle class="t" cx="100" cy="100" r="88"/><circle class="v" cx="100" cy="100" r="88" stroke="#F2A31B" style="--c:553;--o:130"/>
+              <circle class="t" cx="100" cy="100" r="64"/><circle class="v" cx="100" cy="100" r="64" stroke="#8FE3B8" style="--c:402;--o:100"/>
+              <circle class="t" cx="100" cy="100" r="40"/><circle class="v" cx="100" cy="100" r="40" stroke="#fff" style="--c:251;--o:70"/>
+            </g>
+          </svg>
+          <div class="legend">
+            <span data-en="🚶 Move" data-pa="🚶 ਸੈਰ">🚶 Move</span>
+            <span data-en="💧 Water" data-pa="💧 ਪਾਣੀ">💧 Water</span>
+            <span data-en="😴 Sleep" data-pa="😴 ਨੀਂਦ">😴 Sleep</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL 4 SERVICE CATEGORIES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-en="Complete Wellness Directory" data-pa="ਸੰਪੂਰਨ ਵੈੱਲਨੈੱਸ ਸੇਵਾਵਾਂ">Complete Wellness Directory</span>
+        <h2 data-en="Programs Tailored to Your Goal" data-pa="ਤੁਹਾਡੇ ਟੀਚੇ ਮੁਤਾਬਕ ਪ੍ਰੋਗਰਾਮ">Programs Tailored to Your Goal</h2>
+        <p data-en="Tap any program below to book a free consultation with Avtar Singh Wellness Coach." data-pa="ਅਵਤਾਰ ਸਿੰਘ ਵੈੱਲਨੈੱਸ ਕੋਚ ਨਾਲ ਮੁਫ਼ਤ ਸਲਾਹ ਬੁੱਕ ਕਰਨ ਲਈ ਹੇਠਾਂ ਕਿਸੇ ਵੀ ਪ੍ਰੋਗਰਾਮ 'ਤੇ ਟੈਪ ਕਰੋ।"></p>
+      </div>
+
+      <div class="prog-tabs" role="tablist" aria-label="Service categories">
+        <button class="prog-tab active" type="button" data-prog="all"><span data-en="All Programs" data-pa="ਸਾਰੇ ਪ੍ਰੋਗਰਾਮ">All Programs</span> <span class="cnt">40</span></button>
+        <button class="prog-tab" type="button" data-prog="loss"><span data-en="1. Weight Loss" data-pa="1. ਭਾਰ ਘਟਾਉਣਾ">1. Weight Loss</span> <span class="cnt">12</span></button>
+        <button class="prog-tab" type="button" data-prog="gain"><span data-en="2. Weight Gain" data-pa="2. ਭਾਰ ਵਧਾਉਣਾ">2. Weight Gain</span> <span class="cnt">10</span></button>
+        <button class="prog-tab" type="button" data-prog="general"><span data-en="3. General Wellness" data-pa="3. ਆਮ ਤੰਦਰੁਸਤੀ">3. General Wellness</span> <span class="cnt">10</span></button>
+        <button class="prog-tab" type="button" data-prog="special"><span data-en="4. Specialized" data-pa="4. ਵਿਸ਼ੇਸ਼ ਪ੍ਰੋਗਰਾਮ">4. Specialized</span> <span class="cnt">8</span></button>
+      </div>
+
+      <div class="cat-grid" id="catGrid">
+        <!-- 1. Weight Loss Services -->
+        <div class="cat-card reveal" data-prog-cat="loss">
+          <div class="cat-head">
+            <div class="cat-title">
+              <div class="cat-ic">🔥</div>
+              <div>
+                <h3 data-en="1. Weight Loss Services" data-pa="1. ਭਾਰ ਘਟਾਉਣ ਦੀਆਂ ਸੇਵਾਵਾਂ">1. Weight Loss Services</h3>
+                <span data-en="12 guided fat-loss &amp; habit programs" data-pa="12 ਫੈਟ-ਲੌਸ ਅਤੇ ਆਦਤ ਪ੍ਰੋਗਰਾਮ">12 guided fat-loss &amp; habit programs</span>
+              </div>
+            </div>
+          </div>
+          <div class="prog-list">
+            <button class="prog-chip" type="button" data-program="Healthy Weight Loss Program"><span class="dot">✦</span><span data-en="1. Healthy Weight Loss Program" data-pa="1. ਸਿਹਤਮੰਦ ਭਾਰ ਘਟਾਉਣ ਪ੍ਰੋਗਰਾਮ"></span></button>
+            <button class="prog-chip" type="button" data-program="Belly Fat Management"><span class="dot">✦</span><span data-en="2. Belly Fat Management" data-pa="2. ਪੇਟ ਦੀ ਚਰਬੀ ਪ੍ਰਬੰਧਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Full Body Fat Loss Program"><span class="dot">✦</span><span data-en="3. Full Body Fat Loss Program" data-pa="3. ਪੂਰੇ ਸਰੀਰ ਦੀ ਚਰਬੀ ਘਟਾਉਣਾ"></span></button>
+            <button class="prog-chip" type="button" data-program="PCOS/PCOD Weight Management"><span class="dot">✦</span><span data-en="4. PCOS/PCOD Weight Management" data-pa="4. PCOS/PCOD ਭਾਰ ਪ੍ਰਬੰਧਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Thyroid Weight Management"><span class="dot">✦</span><span data-en="5. Thyroid Weight Management" data-pa="5. ਥਾਇਰਾਇਡ ਭਾਰ ਪ੍ਰਬੰਧਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Post-Pregnancy Weight Management"><span class="dot">✦</span><span data-en="6. Post-Pregnancy Weight Management" data-pa="6. ਜਣੇਪੇ ਤੋਂ ਬਾਅਦ ਭਾਰ ਪ੍ਰਬੰਧਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Obesity Management"><span class="dot">✦</span><span data-en="7. Obesity Management" data-pa="7. ਮੋਟਾਪਾ ਪ੍ਰਬੰਧਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Diet & Nutrition Guidance"><span class="dot">✦</span><span data-en="8. Diet &amp; Nutrition Guidance" data-pa="8. ਖੁਰਾਕ ਅਤੇ ਪੋਸ਼ਣ ਮਾਰਗਦਰਸ਼ਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Home-Based Weight Loss Program"><span class="dot">✦</span><span data-en="9. Home-Based Weight Loss Program" data-pa="9. ਘਰੇਲੂ ਭਾਰ ਘਟਾਉਣ ਪ੍ਰੋਗਰਾਮ"></span></button>
+            <button class="prog-chip" type="button" data-program="Lifestyle & Fitness Coaching"><span class="dot">✦</span><span data-en="10. Lifestyle &amp; Fitness Coaching" data-pa="10. ਜੀਵਨ-ਸ਼ੈਲੀ ਅਤੇ ਫਿਟਨੈੱਸ ਕੋਚਿੰਗ"></span></button>
+            <button class="prog-chip" type="button" data-program="Emotional Eating Management"><span class="dot">✦</span><span data-en="11. Emotional Eating Management" data-pa="11. ਭਾਵਨਾਤਮਕ ਖਾਣ-ਪੀਣ ਪ੍ਰਬੰਧਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Healthy Eating Habits"><span class="dot">✦</span><span data-en="12. Healthy Eating Habits" data-pa="12. ਸਿਹਤਮੰਦ ਖਾਣ-ਪੀਣ ਦੀਆਂ ਆਦਤਾਂ"></span></button>
+          </div>
+        </div>
+
+        <!-- 2. Weight Gain Services -->
+        <div class="cat-card reveal" data-prog-cat="gain">
+          <div class="cat-head">
+            <div class="cat-title">
+              <div class="cat-ic">💪</div>
+              <div>
+                <h3 data-en="2. Weight Gain Services" data-pa="2. ਭਾਰ ਵਧਾਉਣ ਦੀਆਂ ਸੇਵਾਵਾਂ">2. Weight Gain Services</h3>
+                <span data-en="10 healthy mass &amp; strength programs" data-pa="10 ਸਿਹਤਮੰਦ ਭਾਰ ਅਤੇ ਤਾਕਤ ਪ੍ਰੋਗਰਾਮ">10 healthy mass &amp; strength programs</span>
+              </div>
+            </div>
+          </div>
+          <div class="prog-list">
+            <button class="prog-chip" type="button" data-program="Healthy Weight Gain Program"><span class="dot">✦</span><span data-en="1. Healthy Weight Gain Program" data-pa="1. ਸਿਹਤਮੰਦ ਭਾਰ ਵਧਾਉਣ ਪ੍ਰੋਗਰਾਮ"></span></button>
+            <button class="prog-chip" type="button" data-program="Underweight Management"><span class="dot">✦</span><span data-en="2. Underweight Management" data-pa="2. ਘੱਟ ਵਜ਼ਨ ਪ੍ਰਬੰਧਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Healthy Muscle Gain"><span class="dot">✦</span><span data-en="3. Healthy Muscle Gain" data-pa="3. ਸਿਹਤਮੰਦ ਮਾਸਪੇਸ਼ੀ ਵਾਧਾ"></span></button>
+            <button class="prog-chip" type="button" data-program="Nutrition & Diet Planning"><span class="dot">✦</span><span data-en="4. Nutrition &amp; Diet Planning" data-pa="4. ਪੋਸ਼ਣ ਅਤੇ ਖੁਰਾਕ ਯੋਜਨਾ"></span></button>
+            <button class="prog-chip" type="button" data-program="Strength & Fitness Guidance"><span class="dot">✦</span><span data-en="5. Strength &amp; Fitness Guidance" data-pa="5. ਤਾਕਤ ਅਤੇ ਫਿਟਨੈੱਸ ਮਾਰਗਦਰਸ਼ਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Healthy Calorie Intake Planning"><span class="dot">✦</span><span data-en="6. Healthy Calorie Intake Planning" data-pa="6. ਸਿਹਤਮੰਦ ਕੈਲੋਰੀ ਯੋਜਨਾ"></span></button>
+            <button class="prog-chip" type="button" data-program="Protein-Rich Diet Guidance"><span class="dot">✦</span><span data-en="7. Protein-Rich Diet Guidance" data-pa="7. ਪ੍ਰੋਟੀਨ ਭਰਪੂਰ ਖੁਰਾਕ ਸਲਾਹ"></span></button>
+            <button class="prog-chip" type="button" data-program="Vegetarian Weight Gain Program"><span class="dot">✦</span><span data-en="8. Vegetarian Weight Gain Program" data-pa="8. ਸ਼ਾਕਾਹਾਰੀ ਭਾਰ ਵਧਾਉਣ ਪ੍ਰੋਗਰਾਮ"></span></button>
+            <button class="prog-chip" type="button" data-program="Lifestyle Improvement"><span class="dot">✦</span><span data-en="9. Lifestyle Improvement" data-pa="9. ਜੀਵਨ-ਸ਼ੈਲੀ ਸੁਧਾਰ"></span></button>
+            <button class="prog-chip" type="button" data-program="Healthy Body Weight Management"><span class="dot">✦</span><span data-en="10. Healthy Body Weight Management" data-pa="10. ਸਿਹਤਮੰਦ ਸਰੀਰਕ ਭਾਰ ਪ੍ਰਬੰਧਨ"></span></button>
+          </div>
+        </div>
+
+        <!-- 3. General Wellness Services -->
+        <div class="cat-card reveal" data-prog-cat="general">
+          <div class="cat-head">
+            <div class="cat-title">
+              <div class="cat-ic">🌿</div>
+              <div>
+                <h3 data-en="3. General Wellness Services" data-pa="3. ਆਮ ਤੰਦਰੁਸਤੀ ਸੇਵਾਵਾਂ">3. General Wellness Services</h3>
+                <span data-en="10 everyday energy &amp; lifestyle programs" data-pa="10 ਰੋਜ਼ਾਨਾ ਊਰਜਾ ਅਤੇ ਜੀਵਨ-ਸ਼ੈਲੀ ਪ੍ਰੋਗਰਾਮ">10 everyday energy &amp; lifestyle programs</span>
+              </div>
+            </div>
+          </div>
+          <div class="prog-list">
+            <button class="prog-chip" type="button" data-program="Nutrition Coaching"><span class="dot">✦</span><span data-en="1. Nutrition Coaching" data-pa="1. ਪੋਸ਼ਣ ਕੋਚਿੰਗ"></span></button>
+            <button class="prog-chip" type="button" data-program="Daily Diet Guidance"><span class="dot">✦</span><span data-en="2. Daily Diet Guidance" data-pa="2. ਰੋਜ਼ਾਨਾ ਖੁਰਾਕ ਮਾਰਗਦਰਸ਼ਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Healthy Lifestyle Coaching"><span class="dot">✦</span><span data-en="3. Healthy Lifestyle Coaching" data-pa="3. ਸਿਹਤਮੰਦ ਜੀਵਨ-ਸ਼ੈਲੀ ਕੋਚਿੰਗ"></span></button>
+            <button class="prog-chip" type="button" data-program="Sleep Management"><span class="dot">✦</span><span data-en="4. Sleep Management" data-pa="4. ਨੀਂਦ ਪ੍ਰਬੰਧਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Stress Management"><span class="dot">✦</span><span data-en="5. Stress Management" data-pa="5. ਤਣਾਅ ਪ੍ਰਬੰਧਨ"></span></button>
+            <button class="prog-chip" type="button" data-program="Energy & Fitness Improvement"><span class="dot">✦</span><span data-en="6. Energy &amp; Fitness Improvement" data-pa="6. ਊਰਜਾ ਅਤੇ ਫਿਟਨੈੱਸ ਸੁਧਾਰ"></span></button>
+            <button class="prog-chip" type="button" data-program="Women's Wellness"><span class="dot">✦</span><span data-en="7. Women's Wellness" data-pa="7. ਮਹਿਲਾ ਤੰਦਰੁਸਤੀ"></span></button>
+            <button class="prog-chip" type="button" data-program="Men's Wellness"><span class="dot">✦</span><span data-en="8. Men's Wellness" data-pa="8. ਪੁਰਸ਼ ਤੰਦਰੁਸਤੀ"></span></button>
+            <button class="prog-chip" type="button" data-program="Healthy Eating Education"><span class="dot">✦</span><span data-en="9. Healthy Eating Education" data-pa="9. ਸਿਹਤਮੰਦ ਖਾਣ-ਪੀਣ ਸਿੱਖਿਆ"></span></button>
+            <button class="prog-chip" type="button" data-program="Online Personal Coaching"><span class="dot">✦</span><span data-en="10. Online Personal Coaching" data-pa="10. ਆਨਲਾਈਨ ਨਿੱਜੀ ਕੋਚਿੰਗ"></span></button>
+          </div>
+        </div>
+
+        <!-- 4. Specialized Wellness Programs -->
+        <div class="cat-card reveal" data-prog-cat="special">
+          <div class="cat-head">
+            <div class="cat-title">
+              <div class="cat-ic">🛡️</div>
+              <div>
+                <h3 data-en="4. Specialized Wellness Programs" data-pa="4. ਵਿਸ਼ੇਸ਼ ਵੈੱਲਨੈੱਸ ਪ੍ਰੋਗਰਾਮ">4. Specialized Wellness Programs</h3>
+                <span data-en="8 targeted lifestyle support programs" data-pa="8 ਖਾਸ ਜੀਵਨ-ਸ਼ੈਲੀ ਸਹਾਇਤਾ ਪ੍ਰੋਗਰਾਮ">8 targeted lifestyle support programs</span>
+              </div>
+            </div>
+          </div>
+          <div class="prog-list">
+            <button class="prog-chip" type="button" data-program="PCOS/PCOD Wellness"><span class="dot">✦</span><span data-en="PCOS/PCOD Wellness" data-pa="PCOS/PCOD ਵੈੱਲਨੈੱਸ"></span></button>
+            <button class="prog-chip" type="button" data-program="Thyroid Wellness"><span class="dot">✦</span><span data-en="Thyroid Wellness" data-pa="ਥਾਇਰਾਇਡ ਵੈੱਲਨੈੱਸ"></span></button>
+            <button class="prog-chip" type="button" data-program="Women's Health & Wellness"><span class="dot">✦</span><span data-en="Women's Health &amp; Wellness" data-pa="ਮਹਿਲਾ ਸਿਹਤ ਅਤੇ ਤੰਦਰੁਸਤੀ"></span></button>
+            <button class="prog-chip" type="button" data-program="Senior Citizen Wellness"><span class="dot">✦</span><span data-en="Senior Citizen Wellness" data-pa="ਬਜ਼ੁਰਗ ਸਿਹਤ ਅਤੇ ਤੰਦਰੁਸਤੀ"></span></button>
+            <button class="prog-chip" type="button" data-program="Digestive Health Education"><span class="dot">✦</span><span data-en="Digestive Health Education" data-pa="ਪਾਚਨ ਸਿਹਤ ਸਿੱਖਿਆ"></span></button>
+            <button class="prog-chip" type="button" data-program="Diabetes Lifestyle Support"><span class="dot">✦</span><span data-en="Diabetes Lifestyle Support" data-pa="ਸ਼ੂਗਰ ਜੀਵਨ-ਸ਼ੈਲੀ ਸਹਾਇਤਾ"></span></button>
+            <button class="prog-chip" type="button" data-program="Heart Health Lifestyle Support"><span class="dot">✦</span><span data-en="Heart Health Lifestyle Support" data-pa="ਦਿਲ ਦੀ ਸਿਹਤ ਜੀਵਨ-ਸ਼ੈਲੀ ਸਹਾਇਤਾ"></span></button>
+            <button class="prog-chip" type="button" data-program="Immunity & Nutrition Education"><span class="dot">✦</span><span data-en="Immunity &amp; Nutrition Education" data-pa="ਇਮਿਊਨਿਟੀ ਅਤੇ ਪੋਸ਼ਣ ਸਿੱਖਿਆ"></span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRANSFORMATION & COMMUNITY PHOTO GALLERY -->
+  <section id="gallery" class="band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-en="Real Results &amp; Community" data-pa="ਅਸਲੀ ਨਤੀਜੇ ਅਤੇ ਕਮਿਊਨਿਟੀ">Real Results &amp; Community</span>
+        <h2 data-en="Transformation &amp; Health Camps" data-pa="ਸਿਹਤ ਬਦਲਾਅ ਅਤੇ ਜਾਗਰੂਕਤਾ ਕੈਂਪ">Transformation &amp; Health Camps</h2>
+        <p data-en="From personal transformation to free community health awareness camps across Punjab — tap any photo to view full screen." data-pa="ਨਿੱਜੀ ਬਦਲਾਅ ਤੋਂ ਲੈ ਕੇ ਪੰਜਾਬ ਭਰ ਵਿੱਚ ਮੁਫ਼ਤ ਸਿਹਤ ਜਾਗਰੂਕਤਾ ਕੈਂਪਾਂ ਤੱਕ — ਪੂਰੀ ਤਸਵੀਰ ਵੇਖਣ ਲਈ ਕਿਸੇ ਵੀ ਫ਼ੋਟੋ 'ਤੇ ਟੈਪ ਕਰੋ।"></p>
+      </div>
+
+      <div class="gallery-tabs" role="tablist" aria-label="Photo categories">
+        <button class="tab-btn active" type="button" data-filter="all" data-en="All Photos" data-pa="ਸਾਰੀਆਂ ਤਸਵੀਰਾਂ">All Photos</button>
+        <button class="tab-btn" type="button" data-filter="transform" data-en="Before &amp; After" data-pa="ਪਹਿਲਾਂ ਅਤੇ ਬਾਅਦ">Before &amp; After</button>
+        <button class="tab-btn" type="button" data-filter="camps" data-en="Health Camps" data-pa="ਸਿਹਤ ਕੈਂਪ">Health Camps</button>
+        <button class="tab-btn" type="button" data-filter="coach" data-en="Coach Avtar" data-pa="ਕੋਚ ਅਵਤਾਰ">Coach Avtar</button>
+      </div>
+
+      <div class="photo-grid" id="photoGrid">
+        <article class="photo-card featured reveal" data-cat="transform" tabindex="0">
+          <div class="photo-wrap">
+            <span class="photo-tag" data-en="Transformation" data-pa="ਬਦਲਾਅ">Transformation</span>
+            <span class="photo-zoom" aria-hidden="true">⤢</span>
+            <img src="photos/WhatsApp Image 2026-12-16 at 1.31.54 PM.jpeg" alt="Avtar Singh Before and After Weight Loss Transformation" loading="lazy">
+          </div>
+          <div class="photo-meta">
+            <h3 data-en="Eat Right · Stay Fit · Feel Great" data-pa="ਸਹੀ ਖਾਓ · ਫਿੱਟ ਰਹੋ · ਵਧੀਆ ਮਹਿਸੂਸ ਕਰੋ">Eat Right · Stay Fit · Feel Great</h3>
+            <p data-en="Real lifestyle transformation with balanced nutrition and daily movement." data-pa="ਸੰਤੁਲਿਤ ਖੁਰਾਕ ਅਤੇ ਰੋਜ਼ਾਨਾ ਕਸਰਤ ਨਾਲ ਅਸਲੀ ਜੀਵਨ-ਸ਼ੈਲੀ ਬਦਲਾਅ।"></p>
+          </div>
+        </article>
+
+        <article class="photo-card featured reveal" data-cat="transform" tabindex="0">
+          <div class="photo-wrap">
+            <span class="photo-tag" data-en="Before &amp; After" data-pa="ਪਹਿਲਾਂ ਤੇ ਬਾਅਦ">Before &amp; After</span>
+            <span class="photo-zoom" aria-hidden="true">⤢</span>
+            <img src="photos/WhatsApp Image 2026-12-16 at 1.31.55 PM.jpeg" alt="Avtar Singh Before and After Comparison" loading="lazy">
+          </div>
+          <div class="photo-meta">
+            <h3 data-en="Sustainable Energy &amp; Confidence" data-pa="ਟਿਕਾਊ ਊਰਜਾ ਅਤੇ ਆਤਮ-ਵਿਸ਼ਵਾਸ">Sustainable Energy &amp; Confidence</h3>
+            <p data-en="No crash diets — just steady, guided habits that last." data-pa="ਕੋਈ ਸਖ਼ਤ ਡਾਈਟ ਨਹੀਂ — ਸਿਰਫ਼ ਪੱਕੀਆਂ ਅਤੇ ਸਿਹਤਮੰਦ ਆਦਤਾਂ।"></p>
+          </div>
+        </article>
+
+        <article class="photo-card reveal" data-cat="camps" tabindex="0">
+          <div class="photo-wrap">
+            <span class="photo-tag" data-en="Health Camp" data-pa="ਸਿਹਤ ਕੈਂਪ">Health Camp</span>
+            <span class="photo-zoom" aria-hidden="true">⤢</span>
+            <img src="photos/WhatsApp Image 2026-12-16 at 1.35.33 PM.jpeg" alt="Free Health Awareness Camp Desk" loading="lazy">
+          </div>
+          <div class="photo-meta">
+            <h3 data-en="15-Min Free Health Checkup" data-pa="15 ਮਿੰਟ ਮੁਫ਼ਤ ਸਿਹਤ ਜਾਂਚ">15-Min Free Health Checkup</h3>
+            <p data-en="BMI, body fat %, visceral fat &amp; metabolic age screening." data-pa="ਬੀਐਮਆਈ, ਬਾਡੀ ਫੈਟ % ਅਤੇ ਮੈਟਾਬੋਲਿਕ ਉਮਰ ਦੀ ਜਾਂਚ।"></p>
+          </div>
+        </article>
+
+        <article class="photo-card reveal" data-cat="camps" tabindex="0">
+          <div class="photo-wrap">
+            <span class="photo-tag" data-en="Community" data-pa="ਕਮਿਊਨਿਟੀ">Community</span>
+            <span class="photo-zoom" aria-hidden="true">⤢</span>
+            <img src="photos/WhatsApp Image 2026-12-16 at 1.35.33 PM (1).jpeg" alt="Health Awareness Camp with Visitors" loading="lazy">
+          </div>
+          <div class="photo-meta">
+            <h3 data-en="Serving Local Families" data-pa="ਸਥਾਨਕ ਪਰਿਵਾਰਾਂ ਦੀ ਸੇਵਾ">Serving Local Families</h3>
+            <p data-en="Helping families understand nutrition and preventive wellness." data-pa="ਪਰਿਵਾਰਾਂ ਨੂੰ ਖੁਰਾਕ ਅਤੇ ਤੰਦਰੁਸਤੀ ਬਾਰੇ ਜਾਗਰੂਕ ਕਰਨਾ।"></p>
+          </div>
+        </article>
+
+        <article class="photo-card reveal" data-cat="camps" tabindex="0">
+          <div class="photo-wrap">
+            <span class="photo-tag" data-en="Awareness" data-pa="ਜਾਗਰੂਕਤਾ">Awareness</span>
+            <span class="photo-zoom" aria-hidden="true">⤢</span>
+            <img src="photos/WhatsApp Image 2026-12-16 at 1.35.32 PM.jpeg" alt="Health Awareness Camp Team" loading="lazy">
+          </div>
+          <div class="photo-meta">
+            <h3 data-en="Community Wellness Drive" data-pa="ਕਮਿਊਨਿਟੀ ਵੈੱਲਨੈੱਸ ਮੁਹਿੰਮ">Community Wellness Drive</h3>
+            <p data-en="Team consultations and free body composition checkups." data-pa="ਟੀਮ ਸਲਾਹ ਅਤੇ ਮੁਫ਼ਤ ਸਰੀਰਕ ਜਾਂਚ ਕੈਂਪ।"></p>
+          </div>
+        </article>
+
+        <article class="photo-card reveal" data-cat="camps" tabindex="0">
+          <div class="photo-wrap">
+            <span class="photo-tag" data-en="Checkup" data-pa="ਚੈੱਕਅਪ">Checkup</span>
+            <span class="photo-zoom" aria-hidden="true">⤢</span>
+            <img src="photos/WhatsApp Image 2026-12-16 at 1.35.33 PM (2).jpeg" alt="Health Camp Consultation" loading="lazy">
+          </div>
+          <div class="photo-meta">
+            <h3 data-en="Personal Guidance" data-pa="ਨਿੱਜੀ ਮਾਰਗਦਰਸ਼ਨ">Personal Guidance</h3>
+            <p data-en="Friendly one-on-one feedback on weight &amp; fitness goals." data-pa="ਭਾਰ ਅਤੇ ਫਿਟਨੈੱਸ ਟੀਚਿਆਂ 'ਤੇ ਦੋਸਤਾਨਾ ਸਲਾਹ।"></p>
+          </div>
+        </article>
+
+        <article class="photo-card reveal" data-cat="coach" tabindex="0">
+          <div class="photo-wrap">
+            <span class="photo-tag" data-en="Coach" data-pa="ਕੋਚ">Coach</span>
+            <span class="photo-zoom" aria-hidden="true">⤢</span>
+            <img src="photos/WhatsApp Image 2026-12-16 at 1.28.06 PM.jpeg" alt="Avtar Singh Portrait" loading="lazy">
+          </div>
+          <div class="photo-meta">
+            <h3 data-en="Approachable &amp; Supportive" data-pa="ਸਹਿਯੋਗੀ ਅਤੇ ਭਰੋਸੇਮੰਦ">Approachable &amp; Supportive</h3>
+            <p data-en="Practical daily habits tailored to Punjabi home cooking." data-pa="ਪੰਜਾਬੀ ਘਰੇਲੂ ਖਾਣੇ ਮੁਤਾਬਕ ਆਸਾਨ ਰੋਜ਼ਾਨਾ ਆਦਤਾਂ।"></p>
+          </div>
+        </article>
+
+        <article class="photo-card reveal" data-cat="coach" tabindex="0">
+          <div class="photo-wrap">
+            <span class="photo-tag" data-en="Coach" data-pa="ਕੋਚ">Coach</span>
+            <span class="photo-zoom" aria-hidden="true">⤢</span>
+            <img src="photos/WhatsApp Image 2026-12-16 at 1.31.55 PM (2).jpeg" alt="Avtar Singh Formal Portrait" loading="lazy">
+          </div>
+          <div class="photo-meta">
+            <h3 data-en="Mandi Gobindgarh &amp; Online" data-pa="ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ ਅਤੇ ਆਨਲਾਈਨ">Mandi Gobindgarh &amp; Online</h3>
+            <p data-en="Book an in-person session or connect from anywhere." data-pa="ਆਮ੍ਹੋ-ਸਾਹਮਣੇ ਮਿਲੋ ਜਾਂ ਕਿਤੋਂ ਵੀ ਆਨਲਾਈਨ ਜੁੜੋ।"></p>
+          </div>
+        </article>
+
+        <article class="photo-card reveal" data-cat="coach" tabindex="0">
+          <div class="photo-wrap">
+            <span class="photo-tag" data-en="Punjab" data-pa="ਪੰਜਾਬ">Punjab</span>
+            <span class="photo-zoom" aria-hidden="true">⤢</span>
+            <img src="photos/WhatsApp Image 2026-12-16 at 1.31.51 PM.jpeg" alt="Avtar Singh at Harmandir Sahib Amritsar" loading="lazy">
+          </div>
+          <div class="photo-meta">
+            <h3 data-en="Mind, Body &amp; Peace" data-pa="ਮਨ, ਸਰੀਰ ਅਤੇ ਸ਼ਾਂਤੀ">Mind, Body &amp; Peace</h3>
+            <p data-en="Holistic wellness rooted in calm daily routines." data-pa="ਸ਼ਾਂਤ ਰੋਜ਼ਾਨਾ ਰੁਟੀਨ 'ਤੇ ਆਧਾਰਿਤ ਸੰਪੂਰਨ ਤੰਦਰੁਸਤੀ।"></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCOPE -->
+  <section>
+    <div class="wrap">
+      <div class="split">
+        <div class="yes reveal"><h3 data-en="What a wellness coach does" data-pa="ਵੈੱਲਨੈੱਸ ਕੋਚ ਕੀ ਕਰਦਾ ਹੈ">What a wellness coach does</h3><p data-en="Lifestyle support, nutrition education, and daily habit motivation so healthy choices become effortless." data-pa="ਜੀਵਨ-ਸ਼ੈਲੀ ਵਿੱਚ ਸਹਾਇਤਾ, ਖੁਰਾਕ ਸਿੱਖਿਆ ਅਤੇ ਹੌਸਲਾ, ਤਾਂ ਜੋ ਸਿਹਤਮੰਦ ਚੋਣਾਂ ਰੋਜ਼ਾਨਾ ਆਦਤ ਬਣ ਜਾਣ।"></p></div>
+        <div class="no reveal"><h3 data-en="What a coach does not do" data-pa="ਕੋਚ ਕੀ ਨਹੀਂ ਕਰਦਾ">What a coach does not do</h3><p data-en="Diagnose medical conditions, prescribe medication or give clinical therapy. For medical treatment, please consult a doctor." data-pa="ਬਿਮਾਰੀ ਦੀ ਪਛਾਣ, ਦਵਾਈ ਲਿਖਣਾ ਜਾਂ ਮੈਡੀਕਲ ਇਲਾਜ। ਡਾਕਟਰੀ ਇਲਾਜ ਲਈ ਕਿਰਪਾ ਕਰਕੇ ਡਾਕਟਰ ਨੂੰ ਮਿਲੋ।"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BMI CALCULATOR -->
+  <section id="bmi" class="band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow" data-en="Health Tool" data-pa="ਸਿਹਤ ਟੂਲ">Health Tool</span>
+        <h2 data-en="BMI calculator" data-pa="ਬੀਐਮਆਈ ਕੈਲਕੁਲੇਟਰ">BMI calculator</h2>
+        <p data-en="Enter your height and weight to see where you stand." data-pa="ਆਪਣਾ ਕੱਦ ਅਤੇ ਵਜ਼ਨ ਭਰੋ ਅਤੇ ਆਪਣੀ ਸਥਿਤੀ ਵੇਖੋ।"></p>
+      </div>
+      <div class="bmi">
+        <div class="card reveal">
+          <label><span data-en="Height (cm)" data-pa="ਕੱਦ (ਸੈਮੀ)"></span><input id="h" type="number" inputmode="decimal" min="100" max="250" placeholder="170"></label>
+          <label><span data-en="Weight (kg)" data-pa="ਵਜ਼ਨ (ਕਿਲੋ)"></span><input id="w" type="number" inputmode="decimal" min="20" max="300" placeholder="70"></label>
+          <div class="err" id="bErr"></div>
+          <button class="btn" id="calc" type="button" data-en="Calculate BMI" data-pa="ਬੀਐਮਆਈ ਗਿਣੋ">Calculate BMI</button>
+        </div>
+        <div class="res reveal" aria-live="polite">
+          <div id="empty"><p data-en="Your result will appear here." data-pa="ਤੁਹਾਡਾ ਨਤੀਜਾ ਇੱਥੇ ਦਿਖਾਈ ਦੇਵੇਗਾ।"></p></div>
+          <div id="out" hidden>
+            <div class="num" id="val"></div>
+            <h3 id="cat"></h3>
+            <div class="gauge"><b id="mk"></b></div>
+            <div class="note" style="display:flex;justify-content:space-between"><span>&lt;18.5</span><span>18.5–24.9</span><span>25–29.9</span><span>30+</span></div>
+            <p id="adv" style="margin-top:14px"></p>
+            <a class="btn wa" id="bmiWa" href="#"><span data-en="Send my BMI on WhatsApp" data-pa="ਆਪਣਾ ਬੀਐਮਆਈ ਵਟਸਐਪ 'ਤੇ ਭੇਜੋ"></span></a>
+            <p class="note" style="margin-top:12px" data-en="BMI is a general guide, not a medical diagnosis." data-pa="ਬੀਐਮਆਈ ਇੱਕ ਆਮ ਅੰਦਾਜ਼ਾ ਹੈ, ਡਾਕਟਰੀ ਜਾਂਚ ਨਹੀਂ।"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="wrap bmi">
+      <div class="reveal">
+        <span class="eyebrow" data-en="Get in Touch" data-pa="ਸੰਪਰਕ ਕਰੋ">Get in Touch</span>
+        <h2 data-en="Start your journey" data-pa="ਆਪਣਾ ਸਫ਼ਰ ਸ਼ੁਰੂ ਕਰੋ">Start your journey</h2>
+        <p data-en="Fill the form and your message opens in WhatsApp, ready to send to Avtar Singh Wellness Coach." data-pa="ਫਾਰਮ ਭਰੋ ਅਤੇ ਤੁਹਾਡਾ ਸੁਨੇਹਾ ਵਟਸਐਪ ਵਿੱਚ ਖੁੱਲ੍ਹ ਜਾਵੇਗਾ, ਅਵਤਾਰ ਸਿੰਘ ਵੈੱਲਨੈੱਸ ਕੋਚ ਨੂੰ ਭੇਜਣ ਲਈ ਤਿਆਰ।"></p>
+        <p><b>📍 </b><span data-en="Vikas Nagar, Mandi Gobindgarh, Dist. Fatehgarh Sahib (PB)" data-pa="ਵਿਕਾਸ ਨਗਰ, ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ, ਜ਼ਿਲ੍ਹਾ ਫ਼ਤਹਿਗੜ੍ਹ ਸਾਹਿਬ (ਪੰਜਾਬ)"></span></p>
+        <p><b>📱 </b><a href="tel:+917717288237">+91 77172 88237</a></p>
+        <div style="margin-top:18px">
+          <button class="btn acc" type="button" data-open-popup data-en="Open Quick Checkup Popup" data-pa="ਮੁਫ਼ਤ ਚੈੱਕਅਪ ਫਾਰਮ ਖੋਲ੍ਹੋ">Open Quick Checkup Popup</button>
+        </div>
+      </div>
+      <form class="card reveal" id="f" novalidate>
+        <label><span data-en="Your name" data-pa="ਤੁਹਾਡਾ ਨਾਮ"></span><input id="n" required autocomplete="name"></label>
+        <label><span data-en="Phone number" data-pa="ਫ਼ੋਨ ਨੰਬਰ"></span><input id="p" type="tel" inputmode="tel" autocomplete="tel"></label>
+        <label><span data-en="Program / Goal" data-pa="ਪ੍ਰੋਗਰਾਮ / ਟੀਚਾ"></span>
+          <select id="g">
+            <option value="Weight Loss Services" data-en="Weight Loss Services" data-pa="ਭਾਰ ਘਟਾਉਣ ਦੀਆਂ ਸੇਵਾਵਾਂ"></option>
+            <option value="Weight Gain Services" data-en="Weight Gain Services" data-pa="ਭਾਰ ਵਧਾਉਣ ਦੀਆਂ ਸੇਵਾਵਾਂ"></option>
+            <option value="General Wellness Services" data-en="General Wellness Services" data-pa="ਆਮ ਤੰਦਰੁਸਤੀ ਸੇਵਾਵਾਂ"></option>
+            <option value="Specialized Wellness Programs (PCOS/Thyroid/Diabetes/Heart)" data-en="Specialized Wellness (PCOS / Thyroid / Diabetes / Heart)" data-pa="ਵਿਸ਼ੇਸ਼ ਪ੍ਰੋਗਰਾਮ (PCOS / ਥਾਇਰਾਇਡ / ਸ਼ੂਗਰ / ਦਿਲ)"></option>
+            <option value="Free 15-min Body Checkup" data-en="Free 15-min Body Checkup" data-pa="ਮੁਫ਼ਤ 15 ਮਿੰਟ ਬਾਡੀ ਚੈੱਕਅਪ"></option>
+          </select>
+        </label>
+        <label><span data-en="Message (optional)" data-pa="ਸੁਨੇਹਾ (ਜ਼ਰੂਰੀ ਨਹੀਂ)"></span><textarea id="m" rows="3"></textarea></label>
+        <div class="err" id="fErr"></div>
+        <button class="btn wa" type="submit" data-en="Book a consultation on WhatsApp" data-pa="ਵਟਸਐਪ 'ਤੇ ਸਲਾਹ ਬੁੱਕ ਕਰੋ">Book a consultation on WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>Avtar Singh Wellness Coach</b></p>
+    <p>Vikas Nagar, Mandi Gobindgarh, Fatehgarh Sahib (PB) · WhatsApp +91 77172 88237</p>
+  </div>
+</footer>
+
+<!-- Desktop Floating WhatsApp -->
+<a class="fab" data-wa="Hi Avtar Singh Wellness Coach, I want to know more about wellness coaching." href="#" aria-label="WhatsApp">💬</a>
+
+<!-- Mobile Bottom Quick Dock -->
+<div class="mob-dock" aria-label="Quick actions">
+  <a class="btn ghost" href="tel:+917717288237" data-en="📞 Call" data-pa="📞 ਕਾਲ">📞 Call</a>
+  <button class="btn acc" type="button" data-open-popup data-en="✨ Free Checkup" data-pa="✨ ਮੁਫ਼ਤ ਜਾਂਚ">✨ Free Checkup</button>
+  <a class="btn wa" data-wa="Hi Avtar Singh Wellness Coach, I want to know more." href="#" data-en="💬 WhatsApp" data-pa="💬 ਵਟਸਐਪ">💬 WhatsApp</a>
+</div>
+
+<!-- LEAD CAPTURE POPUP MODAL -->
+<div class="modal-backdrop" id="leadModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="modal">
+    <button class="modal-close" id="closeLead" type="button" aria-label="Close popup">✕</button>
+    <div class="modal-head">
+      <img class="modal-avatar" src="photos/WhatsApp Image 2026-12-16 at 1.28.06 PM.jpeg" alt="Avtar Singh Wellness Coach">
+      <div>
+        <span class="modal-badge" data-en="Avtar Singh Wellness Coach" data-pa="ਅਵਤਾਰ ਸਿੰਘ ਵੈੱਲਨੈੱਸ ਕੋਚ">Avtar Singh Wellness Coach</span>
+        <h3 id="modalTitle" style="margin:0" data-en="Free 15-Min Health Consultation" data-pa="ਮੁਫ਼ਤ 15 ਮਿੰਟ ਸਿਹਤ ਸਲਾਹ">Free 15-Min Health Consultation</h3>
+      </div>
+    </div>
+    <p style="font-size:.92rem;margin-bottom:14px" data-en="Fill your details below to get a personalized plan on WhatsApp." data-pa="ਵਟਸਐਪ 'ਤੇ ਆਪਣੀ ਨਿੱਜੀ ਯੋਜਨਾ ਲੈਣ ਲਈ ਹੇਠਾਂ ਵੇਰਵੇ ਭਰੋ।"></p>
+    <form id="popForm" novalidate>
+      <label><span data-en="Full name *" data-pa="ਪੂਰਾ ਨਾਮ *"></span><input id="pn" required autocomplete="name"></label>
+      <div class="modal-row">
+        <label><span data-en="Phone / WhatsApp *" data-pa="ਫ਼ੋਨ / ਵਟਸਐਪ *"></span><input id="pp" type="tel" inputmode="tel" autocomplete="tel"></label>
+        <label><span data-en="City / Age (optional)" data-pa="ਸ਼ਹਿਰ / ਉਮਰ"></span><input id="pc" type="text"></label>
+      </div>
+      <label><span data-en="Select Program / Goal" data-pa="ਪ੍ਰੋਗਰਾਮ / ਟੀਚਾ ਚੁਣੋ"></span>
+        <input id="pg" list="programOptions" type="text" value="Healthy Weight Loss Program">
+        <datalist id="programOptions">
+          <option value="Healthy Weight Loss Program"></option>
+          <option value="Belly Fat Management"></option>
+          <option value="PCOS/PCOD Weight Management"></option>
+          <option value="Thyroid Weight Management"></option>
+          <option value="Post-Pregnancy Weight Management"></option>
+          <option value="Healthy Weight Gain Program"></option>
+          <option value="Healthy Muscle Gain"></option>
+          <option value="Vegetarian Weight Gain Program"></option>
+          <option value="Nutrition Coaching"></option>
+          <option value="Online Personal Coaching"></option>
+          <option value="Diabetes Lifestyle Support"></option>
+          <option value="Heart Health Lifestyle Support"></option>
+          <option value="Senior Citizen Wellness"></option>
+        </datalist>
+      </label>
+      <label><span data-en="Anything else? (optional)" data-pa="ਕੋਈ ਹੋਰ ਗੱਲ? (ਜ਼ਰੂਰੀ ਨਹੀਂ)"></span><textarea id="pm" rows="2"></textarea></label>
+      <div class="err" id="pErr"></div>
+      <button class="btn wa" style="width:100%" type="submit" data-en="Send Details on WhatsApp →" data-pa="ਵੇਰਵੇ ਵਟਸਐਪ 'ਤੇ ਭੇਜੋ →">Send Details on WhatsApp →</button>
+    </form>
+  </div>
+</div>
+
+<!-- PHOTO LIGHTBOX MODAL -->
+<div class="modal-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+  <button class="modal-close" id="closeLb" type="button" aria-label="Close photo" style="top:18px;right:18px;z-index:5">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous photo">‹</button>
+  <div class="lightbox-box">
+    <img class="lightbox-img" id="lbImg" src="" alt="">
+    <div class="lightbox-cap" id="lbCap"></div>
+  </div>
+  <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next photo">›</button>
+</div>
+
+<script>
+(function(){
+  var NUM = "917717288237", L = "en";
+  var T = {
+    en:{
+      cat:["Underweight","Healthy weight","Overweight","Obese"],
+      adv:["A little more nourishing food and strength work can help. Let’s plan it together.","Great. Let’s build habits that keep you here.","A gentle plan of food, movement and sleep can bring this down steadily.","Small, steady steps work best. Let’s start a plan that fits your life."],
+      e1:"Enter height 100–250 cm and weight 20–300 kg.",
+      e2:"Please enter your name.",
+      e3:"Enter a valid 10-digit phone number."
+    },
+    pa:{
+      cat:["ਘੱਟ ਵਜ਼ਨ","ਸਿਹਤਮੰਦ ਵਜ਼ਨ","ਵੱਧ ਵਜ਼ਨ","ਮੋਟਾਪਾ"],
+      adv:["ਥੋੜ੍ਹਾ ਹੋਰ ਪੌਸ਼ਟਿਕ ਖਾਣਾ ਅਤੇ ਤਾਕਤ ਦੀ ਕਸਰਤ ਮਦਦ ਕਰੇਗੀ। ਆਓ ਮਿਲ ਕੇ ਯੋਜਨਾ ਬਣਾਈਏ।","ਬਹੁਤ ਵਧੀਆ। ਆਓ ਅਜਿਹੀਆਂ ਆਦਤਾਂ ਬਣਾਈਏ ਜੋ ਤੁਹਾਨੂੰ ਇੱਥੇ ਹੀ ਰੱਖਣ।","ਖੁਰਾਕ, ਕਸਰਤ ਅਤੇ ਨੀਂਦ ਦੀ ਹੌਲੀ-ਹੌਲੀ ਯੋਜਨਾ ਨਾਲ ਇਹ ਲਗਾਤਾਰ ਘਟ ਸਕਦਾ ਹੈ।","ਛੋਟੇ ਪਰ ਲਗਾਤਾਰ ਕਦਮ ਸਭ ਤੋਂ ਵਧੀਆ ਹਨ। ਆਓ ਤੁਹਾਡੀ ਜ਼ਿੰਦਗੀ ਮੁਤਾਬਕ ਯੋਜਨਾ ਸ਼ੁਰੂ ਕਰੀਏ।"],
+      e1:"ਕੱਦ 100–250 ਸੈਮੀ ਅਤੇ ਵਜ਼ਨ 20–300 ਕਿਲੋ ਭਰੋ।",
+      e2:"ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਨਾਮ ਭਰੋ।",
+      e3:"ਸਹੀ 10 ਅੰਕਾਂ ਦਾ ਫ਼ੋਨ ਨੰਬਰ ਭਰੋ।"
+    }
+  };
+  var $ = function(i){ return document.getElementById(i); };
+  function wa(t){ return "https://wa.me/" + NUM + "?text=" + encodeURIComponent(t); }
+
+  function setLang(l){
+    L = l;
+    document.documentElement.lang = l === "pa" ? "pa" : "en";
+    document.querySelectorAll("[data-en]").forEach(function(e){
+      e.textContent = e.getAttribute("data-" + l);
+    });
+    $("bEn").setAttribute("aria-pressed", l === "en");
+    $("bPa").setAttribute("aria-pressed", l === "pa");
+    $("n").placeholder = l === "pa" ? "ਪੂਰਾ ਨਾਮ" : "Full name";
+    $("p").placeholder = "98765 43210";
+    $("pn").placeholder = l === "pa" ? "ਪੂਰਾ ਨਾਮ" : "Full name";
+    $("pp").placeholder = "98765 43210";
+    $("pc").placeholder = l === "pa" ? "ਜਿਵੇਂ ਮੰਡੀ ਗੋਬਿੰਦਗੜ੍ਹ, 32" : "e.g. Gobindgarh, 32";
+    if(!$("out").hidden) show(last);
+  }
+  $("bEn").onclick = function(){ setLang("en"); };
+  $("bPa").onclick = function(){ setLang("pa"); };
+
+  // Theme Toggle
+  var themeBtn = $("themeBtn");
+  function syncThemeIcon(){
+    var isDark = document.documentElement.getAttribute("data-theme") === "dark" ||
+      (!document.documentElement.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme:dark)").matches);
+    themeBtn.textContent = isDark ? "☀️" : "🌙";
+  }
+  themeBtn.onclick = function(){
+    var isDark = document.documentElement.getAttribute("data-theme") === "dark" ||
+      (!document.documentElement.getAttribute("data-theme") && window.matchMedia("(prefers-color-scheme:dark)").matches);
+    document.documentElement.setAttribute("data-theme", isDark ? "light" : "dark");
+    syncThemeIcon();
+  };
+  syncThemeIcon();
+
+  document.querySelectorAll("[data-wa]").forEach(function(a){
+    a.href = wa(a.getAttribute("data-wa"));
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+
+  // Mobile Menu Drawer
+  var menuBtn = $("menuBtn"), mobNav = $("mobNav");
+  menuBtn.onclick = function(){
+    var open = mobNav.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open);
+    menuBtn.textContent = open ? "✕" : "☰";
+  };
+  mobNav.querySelectorAll("a, button").forEach(function(el){
+    el.addEventListener("click", function(){
+      mobNav.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.textContent = "☰";
+    });
+  });
+
+  // Program Category Tabs
+  var catCards = Array.prototype.slice.call(document.querySelectorAll(".cat-card"));
+  document.querySelectorAll(".prog-tab").forEach(function(tab){
+    tab.addEventListener("click", function(){
+      document.querySelectorAll(".prog-tab").forEach(function(b){ b.classList.remove("active"); });
+      tab.classList.add("active");
+      var f = tab.getAttribute("data-prog");
+      catCards.forEach(function(c){
+        if(f === "all"){
+          c.classList.remove("hidden-prog","solo-view");
+        }else if(c.getAttribute("data-prog-cat") === f){
+          c.classList.remove("hidden-prog");
+          c.classList.add("solo-view");
+        }else{
+          c.classList.add("hidden-prog");
+          c.classList.remove("solo-view");
+        }
+      });
+    });
+  });
+
+  // BMI Calculator
+  var last = null;
+  function idx(b){ return b < 18.5 ? 0 : b < 25 ? 1 : b < 30 ? 2 : 3; }
+  function show(b){
+    var i = idx(b);
+    $("val").textContent = b.toFixed(1);
+    $("cat").textContent = T[L].cat[i];
+    $("adv").textContent = T[L].adv[i];
+    $("mk").style.left = "calc(" + Math.max(0, Math.min(100, (b - 12) / 28 * 100)) + "% - 3px)";
+  }
+  $("calc").onclick = function(){
+    var h = parseFloat($("h").value), w = parseFloat($("w").value);
+    if(!(h >= 100 && h <= 250 && w >= 20 && w <= 300)){ $("bErr").textContent = T[L].e1; return; }
+    $("bErr").textContent = "";
+    var b = w / Math.pow(h / 100, 2);
+    last = b;
+    $("empty").hidden = true;
+    $("out").hidden = false;
+    show(b);
+    $("bmiWa").href = wa("Hi Avtar Singh Wellness Coach, my BMI is " + b.toFixed(1) + " (" + T.en.cat[idx(b)] + "). Height " + h + " cm, weight " + w + " kg. I would like help with a plan.");
+    $("bmiWa").target = "_blank";
+    $("bmiWa").rel = "noopener";
+  };
+
+  // Contact Form
+  $("f").onsubmit = function(e){
+    e.preventDefault();
+    var n = $("n").value.trim(), p = $("p").value.replace(/\D/g, "");
+    if(!n){ $("fErr").textContent = T[L].e2; return; }
+    if(p.length < 10){ $("fErr").textContent = T[L].e3; return; }
+    $("fErr").textContent = "";
+    var m = $("m").value.trim();
+    window.open(wa("Hi Avtar Singh Wellness Coach, I am " + n + ". Phone: " + p + ". Interested in: " + $("g").value + "." + (m ? " Message: " + m : "")), "_blank", "noopener");
+  };
+
+  // Lead Capture Popup Modal
+  var leadModal = $("leadModal");
+  function openLead(programName){
+    if(programName) $("pg").value = programName;
+    leadModal.classList.add("open");
+    leadModal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("no-scroll");
+    setTimeout(function(){ $("pn").focus(); }, 120);
+  }
+  function closeLead(){
+    leadModal.classList.remove("open");
+    leadModal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("no-scroll");
+  }
+  document.querySelectorAll("[data-open-popup]").forEach(function(btn){
+    btn.addEventListener("click", function(){ openLead(); });
+  });
+  document.querySelectorAll("[data-program]").forEach(function(chip){
+    chip.addEventListener("click", function(){
+      openLead(chip.getAttribute("data-program"));
+    });
+  });
+  $("closeLead").onclick = closeLead;
+  leadModal.addEventListener("click", function(e){ if(e.target === leadModal) closeLead(); });
+
+  $("popForm").onsubmit = function(e){
+    e.preventDefault();
+    var n = $("pn").value.trim(), p = $("pp").value.replace(/\D/g, "");
+    if(!n){ $("pErr").textContent = T[L].e2; return; }
+    if(p.length < 10){ $("pErr").textContent = T[L].e3; return; }
+    $("pErr").textContent = "";
+    var c = $("pc").value.trim(), g = $("pg").value.trim(), m = $("pm").value.trim();
+    var msg = "Hi Avtar Singh Wellness Coach, I filled the checkup form. Name: " + n + ". Phone: " + p + (c ? ". City/Age: " + c : "") + (g ? ". Program: " + g : "") + "." + (m ? " Note: " + m : "");
+    window.open(wa(msg), "_blank", "noopener");
+    closeLead();
+  };
+
+  // Auto-open popup once per session after 5 seconds
+  try{
+    if(!sessionStorage.getItem("avtar_popup_seen")){
+      setTimeout(function(){
+        if(!leadModal.classList.contains("open") && !$("lightbox").classList.contains("open")){
+          openLead();
+          sessionStorage.setItem("avtar_popup_seen", "1");
+        }
+      }, 5000);
+    }
+  }catch(_){}
+
+  // Gallery Category Filter
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".photo-card"));
+  document.querySelectorAll(".tab-btn").forEach(function(tab){
+    tab.addEventListener("click", function(){
+      document.querySelectorAll(".tab-btn").forEach(function(b){ b.classList.remove("active"); });
+      tab.classList.add("active");
+      var f = tab.getAttribute("data-filter");
+      cards.forEach(function(c){
+        if(f === "all" || c.getAttribute("data-cat") === f) c.classList.remove("hidden-cat");
+        else c.classList.add("hidden-cat");
+      });
+    });
+  });
+
+  // Cool 3D Tilt on Desktop Pointer Hover
+  if(window.matchMedia("(hover:hover) and (pointer:fine)").matches){
+    cards.forEach(function(card){
+      card.addEventListener("mousemove", function(e){
+        var r = card.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5;
+        var y = (e.clientY - r.top) / r.height - 0.5;
+        card.style.transform = "perspective(700px) rotateX(" + (-y * 6).toFixed(2) + "deg) rotateY(" + (x * 6).toFixed(2) + "deg) translateY(-6px)";
+      });
+      card.addEventListener("mouseleave", function(){ card.style.transform = ""; });
+    });
+  }
+
+  // Interactive Photo Lightbox
+  var lb = $("lightbox"), lbImg = $("lbImg"), lbCap = $("lbCap"), activeIdx = 0;
+  function visibleCards(){ return cards.filter(function(c){ return !c.classList.contains("hidden-cat"); }); }
+  function showLb(i){
+    var list = visibleCards();
+    if(!list.length) return;
+    activeIdx = (i + list.length) % list.length;
+    var c = list[activeIdx];
+    var img = c.querySelector("img");
+    lbImg.src = img.src;
+    lbImg.alt = img.alt;
+    lbCap.textContent = c.querySelector("h3").textContent;
+  }
+  function openLb(card){
+    showLb(visibleCards().indexOf(card));
+    lb.classList.add("open");
+    lb.setAttribute("aria-hidden", "false");
+    document.body.classList.add("no-scroll");
+  }
+  function closeLb(){
+    lb.classList.remove("open");
+    lb.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("no-scroll");
+  }
+  cards.forEach(function(c){
+    c.addEventListener("click", function(){ openLb(c); });
+    c.addEventListener("keydown", function(e){ if(e.key === "Enter" || e.key === " "){ e.preventDefault(); openLb(c); } });
+  });
+  $("closeLb").onclick = closeLb;
+  $("lbPrev").onclick = function(e){ e.stopPropagation(); showLb(activeIdx - 1); };
+  $("lbNext").onclick = function(e){ e.stopPropagation(); showLb(activeIdx + 1); };
+  lb.addEventListener("click", function(e){ if(e.target === lb) closeLb(); });
+
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape"){
+      if(leadModal.classList.contains("open")) closeLead();
+      if(lb.classList.contains("open")) closeLb();
+    }else if(lb.classList.contains("open")){
+      if(e.key === "ArrowLeft") showLb(activeIdx - 1);
+      if(e.key === "ArrowRight") showLb(activeIdx + 1);
+    }
+  });
+
+  // Scroll Reveal Observer
+  var revs = document.querySelectorAll(".reveal");
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add("in");
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.1, rootMargin:"0px 0px -24px 0px"});
+    revs.forEach(function(el, idx){
+      el.style.transitionDelay = Math.min((idx % 4) * 65, 195) + "ms";
+      io.observe(el);
+    });
+  }else{
+    revs.forEach(function(el){ el.classList.add("in"); });
+  }
+
+  setLang("en");
+})();
+</script>
+</body>
+</html>
